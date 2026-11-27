@@ -54,6 +54,7 @@ export default defineConfig({
               },
               { text: "连接规则", link: "/docs/rules/connection-rules" },
               { text: "Python 程序", link: "/docs/rules/python-programs" },
+              { text: "Lua 程序", link: "/docs/rules/lua-programs" },
               { text: "节点参考", link: "/docs/node-reference" },
             ],
           },
